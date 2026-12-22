@@ -1,6 +1,6 @@
 window.DASHBOARD_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-22T09:13:08+08:00",
+  "generated_at": "2026-12-22T15:49:01+08:00",
   "route": [
     {
       "name": "成都",
@@ -10,20 +10,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": 3.7,
+        "time": "2026-12-22T15:45",
+        "temperature": 8.4,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed": 3.4,
-        "description": "局部多云"
+        "weather_code": 3,
+        "wind_speed": 3.3,
+        "description": "阴天"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 8.4,
-        "temperature_min": 3.3,
+        "temperature_max": 8.5,
+        "temperature_min": 2.4,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 7.4
+        "wind_speed_max": 7.2
       }
     },
     {
@@ -34,20 +34,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": 2.1,
+        "time": "2026-12-22T15:45",
+        "temperature": 7.2,
         "precipitation": 0.0,
         "weather_code": 3,
-        "wind_speed": 2.0,
+        "wind_speed": 7.7,
         "description": "阴天"
       },
       "daily": {
         "weather_code": 45,
-        "temperature_max": 7.2,
+        "temperature_max": 7.5,
         "temperature_min": 1.0,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 8.1
+        "wind_speed_max": 7.8
       }
     },
     {
@@ -58,20 +58,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -2.0,
+        "time": "2026-12-22T15:45",
+        "temperature": 8.5,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed": 3.0,
-        "description": "晴朗"
+        "weather_code": 2,
+        "wind_speed": 5.6,
+        "description": "局部多云"
       },
       "daily": {
-        "weather_code": 3,
-        "temperature_max": 10.6,
-        "temperature_min": -4.2,
+        "weather_code": 2,
+        "temperature_max": 10.9,
+        "temperature_min": -3.7,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 5.5
+        "wind_speed_max": 5.6
       }
     },
     {
@@ -82,20 +82,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -1.7,
+        "time": "2026-12-22T15:45",
+        "temperature": 12.7,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed": 2.8,
-        "description": "晴朗"
+        "weather_code": 1,
+        "wind_speed": 20.5,
+        "description": "大部晴朗"
       },
       "daily": {
         "weather_code": 3,
         "temperature_max": 13.3,
-        "temperature_min": -4.7,
+        "temperature_min": -4.8,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 22.5
+        "wind_speed_max": 21.7
       }
     },
     {
@@ -106,20 +106,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -0.1,
+        "time": "2026-12-22T15:45",
+        "temperature": 21.3,
         "precipitation": 0.0,
         "weather_code": 1,
-        "wind_speed": 1.9,
+        "wind_speed": 10.6,
         "description": "大部晴朗"
       },
       "daily": {
-        "weather_code": 3,
-        "temperature_max": 22.2,
-        "temperature_min": -3.1,
+        "weather_code": 2,
+        "temperature_max": 21.9,
+        "temperature_min": -3.7,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 12.4
+        "wind_speed_max": 9.9
       }
     },
     {
@@ -130,20 +130,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -3.4,
+        "time": "2026-12-22T15:45",
+        "temperature": 11.0,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed": 3.1,
-        "description": "局部多云"
+        "weather_code": 1,
+        "wind_speed": 22.9,
+        "description": "大部晴朗"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 11.7,
-        "temperature_min": -5.2,
+        "temperature_max": 11.5,
+        "temperature_min": -6.1,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 26.1
+        "wind_speed_max": 28.3
       }
     },
     {
@@ -154,20 +154,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": 1.6,
+        "time": "2026-12-22T15:45",
+        "temperature": 20.3,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed": 4.0,
-        "description": "局部多云"
+        "weather_code": 1,
+        "wind_speed": 7.6,
+        "description": "大部晴朗"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 20.2,
-        "temperature_min": -0.5,
+        "temperature_max": 20.3,
+        "temperature_min": -1.3,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 11.5
+        "wind_speed_max": 11.0
       }
     },
     {
@@ -178,20 +178,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -5.6,
+        "time": "2026-12-22T15:45",
+        "temperature": 11.2,
         "precipitation": 0.0,
-        "weather_code": 1,
-        "wind_speed": 6.6,
-        "description": "大部晴朗"
+        "weather_code": 3,
+        "wind_speed": 19.3,
+        "description": "阴天"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 11.7,
-        "temperature_min": -7.9,
+        "temperature_max": 11.5,
+        "temperature_min": -8.2,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 20.1
+        "wind_speed_max": 20.0
       }
     },
     {
@@ -202,20 +202,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -5.2,
+        "time": "2026-12-22T15:45",
+        "temperature": 7.2,
         "precipitation": 0.0,
-        "weather_code": 1,
-        "wind_speed": 3.6,
-        "description": "大部晴朗"
+        "weather_code": 2,
+        "wind_speed": 6.0,
+        "description": "局部多云"
       },
       "daily": {
         "weather_code": 3,
         "temperature_max": 7.2,
-        "temperature_min": -6.3,
+        "temperature_min": -6.2,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 8.1
+        "wind_speed_max": 7.7
       }
     },
     {
@@ -226,17 +226,17 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -4.9,
+        "time": "2026-12-22T15:45",
+        "temperature": 10.6,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed": 1.7,
-        "description": "局部多云"
+        "weather_code": 1,
+        "wind_speed": 0.6,
+        "description": "大部晴朗"
       },
       "daily": {
         "weather_code": 3,
         "temperature_max": 10.6,
-        "temperature_min": -5.6,
+        "temperature_min": -6.1,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
         "wind_speed_max": 2.3
@@ -250,20 +250,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -7.1,
+        "time": "2026-12-22T15:45",
+        "temperature": 11.9,
         "precipitation": 0.0,
         "weather_code": 2,
-        "wind_speed": 2.4,
+        "wind_speed": 0.5,
         "description": "局部多云"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 12.1,
-        "temperature_min": -7.8,
+        "temperature_max": 11.9,
+        "temperature_min": -8.2,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 2.8
+        "wind_speed_max": 3.0
       }
     },
     {
@@ -274,20 +274,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": -11.1,
+        "time": "2026-12-22T15:45",
+        "temperature": 11.3,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed": 2.7,
-        "description": "局部多云"
+        "weather_code": 3,
+        "wind_speed": 4.7,
+        "description": "阴天"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 11.4,
+        "temperature_max": 11.3,
         "temperature_min": -11.3,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 6.7
+        "wind_speed_max": 6.6
       }
     },
     {
@@ -298,20 +298,20 @@ window.DASHBOARD_DATA = {
       "risk": "low",
       "risk_reason": "未见突出天气信号",
       "current": {
-        "time": "2026-12-22T09:00",
-        "temperature": 1.2,
+        "time": "2026-12-22T15:45",
+        "temperature": 12.1,
         "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed": 1.3,
-        "description": "阴天"
+        "weather_code": 0,
+        "wind_speed": 11.0,
+        "description": "晴朗"
       },
       "daily": {
         "weather_code": 3,
-        "temperature_max": 12.4,
-        "temperature_min": 1.1,
+        "temperature_max": 12.3,
+        "temperature_min": 0.8,
         "precipitation_sum": 0.0,
         "precipitation_probability_max": 0.0,
-        "wind_speed_max": 12.5
+        "wind_speed_max": 12.3
       }
     }
   ],
@@ -321,7 +321,7 @@ window.DASHBOARD_DATA = {
       "name": "Open-Meteo 沿线天气",
       "category": "weather",
       "status": "ok",
-      "checked_at": "2026-12-22T09:12:41+08:00",
+      "checked_at": "2026-12-22T15:48:33+08:00",
       "message": "13 个城镇坐标的当前天气与当日预测已更新",
       "url": "https://open-meteo.com/"
     },
@@ -329,15 +329,15 @@ window.DASHBOARD_DATA = {
       "name": "西藏自治区交通运输厅",
       "category": "road",
       "status": "error",
-      "checked_at": "2026-12-22T09:12:42+08:00",
-      "message": "本次更新失败：URLError（<urlopen error [Errno 104] Connection reset by peer>）",
+      "checked_at": "2026-12-22T15:48:35+08:00",
+      "message": "本次更新失败：ValueError（未在西藏交通运输厅列表中找到路网运行通告）",
       "url": "https://jtt.xizang.gov.cn/bsfw/cxfw/"
     },
     {
       "name": "四川省交通运输厅路况页",
       "category": "road",
       "status": "error",
-      "checked_at": "2026-12-22T09:13:08+08:00",
+      "checked_at": "2026-12-22T15:49:01+08:00",
       "message": "本次更新失败：URLError（<urlopen error [Errno 101] Network is unreachable>）",
       "url": "https://jtt.sc.gov.cn/jtt/c101919/speed_jk.shtml"
     }
