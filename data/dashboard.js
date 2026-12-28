@@ -1,6 +1,6 @@
 window.DASHBOARD_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:46:32+08:00",
+  "generated_at": "2026-12-29T03:51:33+08:00",
   "route": [
     {
       "name": "成都",
@@ -320,24 +320,24 @@ window.DASHBOARD_DATA = {
     {
       "name": "Open-Meteo 沿线天气",
       "category": "weather",
-      "status": "ok",
-      "checked_at": "2026-12-28T16:46:05+08:00",
-      "message": "13 个城镇坐标的当前天气与当日预测已更新",
+      "status": "error",
+      "checked_at": "2026-12-29T03:51:05+08:00",
+      "message": "本次更新失败：HTTPError（HTTP Error 429: Too Many Requests）",
       "url": "https://open-meteo.com/"
     },
     {
       "name": "西藏自治区交通运输厅",
       "category": "road",
       "status": "error",
-      "checked_at": "2026-12-28T16:46:07+08:00",
-      "message": "本次更新失败：URLError（<urlopen error [Errno 104] Connection reset by peer>）",
+      "checked_at": "2026-12-29T03:51:08+08:00",
+      "message": "本次更新失败：ValueError（未在西藏交通运输厅列表中找到路网运行通告）",
       "url": "https://jtt.xizang.gov.cn/bsfw/cxfw/"
     },
     {
       "name": "四川省交通运输厅路况页",
       "category": "road",
       "status": "error",
-      "checked_at": "2026-12-28T16:46:32+08:00",
+      "checked_at": "2026-12-29T03:51:33+08:00",
       "message": "本次更新失败：URLError（<urlopen error [Errno 101] Network is unreachable>）",
       "url": "https://jtt.sc.gov.cn/jtt/c101919/speed_jk.shtml"
     }
